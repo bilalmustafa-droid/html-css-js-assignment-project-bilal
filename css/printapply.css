@@ -1,0 +1,15 @@
+@media print {
+
+    nav,
+    div#apply,
+    div#welcome,
+    button {
+    display: none;
+}
+
+table {
+    margin: auto;
+    width: 80% !important;
+    border-collapse: collapse;
+}
+}

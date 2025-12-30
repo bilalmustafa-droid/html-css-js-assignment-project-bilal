@@ -1,0 +1,73 @@
+.welcome {
+    padding-right: 25%;
+    padding-left: 25%;
+    padding-top: 1%;
+    background-color: lightblue;
+}
+
+.welcome>ul {
+    padding-top: 2%;
+    padding-right: 5%;
+    padding-bottom: 2%;
+    padding-left: 5%;
+}
+
+.locimage,
+.location {
+    float: left;
+    width: 45%;
+}
+
+.location {
+    padding-top: 5%;
+    padding-left: 10%;
+}
+
+
+.loc2 {
+    width: 80%;
+    height: auto;
+    padding-left: 20%;
+    padding-top: 1%;
+}
+
+h2 {
+    text-align: center;
+    padding: 1%;
+}
+
+
+.location>h2 {
+    text-align: left;
+    padding-bottom: 5%;
+}
+
+.reservationblock {
+    clear: both;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+legend {
+    font-weight: bold;
+}
+
+label {
+    margin: 1%;
+    width: 12%;
+    display: inline-block;
+}
+
+input, select  {
+    margin: 1%;
+}
+
+.reservationblock button {
+    margin: 1%;
+    padding: 1%;
+    border-radius: 4px;
+}
+
+button {
+    position: relative;
+}

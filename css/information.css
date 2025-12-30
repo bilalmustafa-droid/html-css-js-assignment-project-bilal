@@ -1,0 +1,44 @@
+.promotionblock1 h2 {
+    float: left;
+    height: auto;
+    width: 30%;
+    margin-left: 10%;
+    padding-top: 2%;
+    font-weight: bold;
+}
+
+.promotionblock1 video {
+    float: left;
+    height: auto;
+    width: 30%;
+    margin-left: 10%;
+    padding-top: 2%
+}
+.promotionblock2 h2 {
+    float: left;
+    height: auto;
+    width: 30%;
+    margin-left: 10%;
+    padding-top: 2%
+}
+
+.promoVideo {
+    float: left;
+    height: auto;
+    width: 30%;
+    margin-left: 10%;
+    padding-top: 2%;
+    margin-bottom: 2%;
+    padding-bottom: 2%;
+}
+
+table {
+    clear: both;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+main h1 {
+    text-align: center;
+    margin: 2%;
+}

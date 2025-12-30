@@ -1,0 +1,78 @@
+header, footer {
+    text-align: center;
+    /* background-color: rgb(7, 164, 164); */
+    background: radial-gradient(circle, rgb(83, 151, 173), rgb(104, 70, 104));
+    clear: both;
+}
+#headerlogo {
+    max-width: 100%;
+}
+footer>p {
+    color: white;
+} 
+
+nav>ul>li {
+    display: inline-block;
+}
+
+nav>ul {
+    background-color: rgb(5, 5, 38);
+    padding: 1%;
+}
+
+nav>ul>li a {
+    color: white;
+    display: block;
+    text-align: center;
+    padding: 14px;
+    text-decoration: none;
+    font-size: 1.2em;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+nav>ul>li a:link {
+    color: white;
+}
+
+nav>ul>li a:visited {
+    color: lightblue;
+}
+
+nav>ul>li a:hover {
+    background-color: rgb(91, 10, 120);
+}
+
+nav>ul>li a:active {
+    background-color: yellow;
+}
+
+tbody>tr:nth-child(odd) {
+    background-color: burlywood;
+}
+tbody>tr:nth-child(even) {
+    background-color:  rgb(90, 89, 89);
+}
+thead>tr {
+    background-color: rgb(117, 80, 80);
+}
+caption, th, td {
+    text-align: center;
+}
+tbody>tr:hover {
+    background-color: brown;
+}
+caption {
+    background-color: rgb(44, 15, 15);
+    color: lightgrey;
+}
+table{
+    margin: 1%;
+    background-color: rgb(44, 15, 15);
+}
+footer {
+    max-width: 100%;
+}

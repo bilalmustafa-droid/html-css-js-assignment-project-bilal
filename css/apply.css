@@ -1,0 +1,96 @@
+h2 {
+    text-align: center;
+    margin: 1%;
+    padding: 1%;
+}
+
+#apply {
+    border: 1px solid lightblue;
+    /* display: inline-block */
+}
+
+#optical-sensing,
+#bio-sensing,
+#smart-sensing {
+    display: inline-block;
+    background-color: rgb(114, 67, 57);
+    width: 25%;
+    text-align: center;
+    padding: 0 50px;
+    border: 2px dotted black;
+    border-radius: 10px;
+    color: black;
+}
+
+.opticalform,
+.bioform,
+.smartform {
+    display: none;
+    width: 100%;
+}
+
+.opticalform:hover,
+.bioform:hover,
+.smartform:hover {
+    display: inline-block;
+}
+
+#optical-sensing:hover~.opticalform,
+#bio-sensing:hover~.bioform,
+#smart-sensing:hover~.smartform {
+    display: inline-block;
+}
+
+#optical-sensing:hover,
+#bio-sensing:hover,
+#smart-sensing:hover {
+    background-color: white;
+}
+
+.summary {
+    width: 40%;
+}
+.summary h2 {
+    text-align: left;
+}
+
+.summary h3 {
+    margin: 1%;
+}
+
+.summary button {
+    margin-left: 2%;
+    margin-bottom: 1%;
+    border: 5px solid darkgreen;
+    border-radius: 4px;
+    padding: 1%;
+}
+
+div>form {
+    margin: auto;
+    float: left;
+    width: 31.2%;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 5px;
+    border-collapse: collapse;
+    text-align: center;
+}
+form:hover {
+    background-color: antiquewhite;
+    box-shadow: black 0px 10px 20px, gray 0px 6px 6px
+}
+div>form>img {    
+    max-width: 80%;
+}
+div>form>label {    
+    max-width: 80%;
+}
+div>form>input {    
+    max-width: 80%;
+}
+
+button {
+    position: relative
+}

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/default1.css">
+    <link rel="stylesheet" href="./css/information.css">
+    <title>Information</title>
+</head>
+
+<body>
+    <header>
+        <img id="headerlogo" src="image/logo.png" alt="Intelligent Sensing Lab" width="550" height="150">
+        <h1>Intelligent Sensing Lab</h1>
+    </header>
+    <nav>
+        <ul>
+            <li> <a href="home.html">Home</a></li>
+            <li> <a href="about.html">About</a> </li>
+            <li> <a href="apply.html">Apply</a></li>
+            <li><a href="visit.html">Visit</a></li>
+            <li><a href="information.html">Information</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h1>Program</h1>
+        <!-- <div class="promotionblock1">
+            <h2>Optical Sensing Division has 8 openings for PhD researchers! Develop next-gen
+                imaging systems.</h2>
+            <video width="700" controls autoplay loop muted>
+                <source src="https://personal.cs.cityu.edu.hk/~cs2204/2025/video/video2.mp4" type="video/mp4">
+                <source src="https://personal.cs.cityu.edu.hk/~cs2204/2025/video/video2.webm" type="video/webm">
+            </video>
+        </div>
+        <div class="promotionblock2">
+            <h2>Bio-Sensing Group offers 5 internship positions in medical sensor development!</h2>
+            <video width="700" controls autoplay loop muted>
+                <source src="https://personal.cs.cityu.edu.hk/~cs2204/2025/video/video1.mp4" type="video/mp4">
+                <source src="https://personal.cs.cityu.edu.hk/~cs2204/2025/video/video1.webm" type="video/webm">
+            </video>
+        </div> -->
+        <div class="promotionblock1">
+            <!-- ID for JavaScript text cycling. This is the <h2> where text will appear bold (h2 size). -->
+            <h2 id="promotionTextContainer">Loading promotional message...</h2>
+            
+            <!-- Minimal change to video: added ID, removed 'loop' attribute. -->
+            <video id="promoVideo" width="700" controls autoplay muted>
+                <source src="https://personal.cs.cityu.edu.hk/~cs2204/2025/video/video2.mp4" type="video/mp4">
+            </video>
+        </div>
+        
+        <!-- Removed redundant promotionblock2 content since video and text are now cycled in promotionblock1 -->
+        
+        <div class="informationtable">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Research Divisions</th>
+                        <th>Focus Area</th>
+                        <th>Open Positions</th>
+                        <th>Stipend (HKD/month)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Optical Sensing</td>
+                        <td>Hyperspectral Imaging</td>
+                        <td>4</td>
+                        <td class="stipend">18,000</td>
+                    </tr>
+                    <tr>
+                        <td>Optical Sensing</td>
+                        <td>LiDAR Development</td>
+                        <td>3</td>
+                        <td class="stipend">16,500</td>
+                    </tr>
+                    <tr>
+                        <td>Bio-Sensing</td>
+                        <td>Medical Diagnostics</td>
+                        <td>5</td>
+                        <td class="stipend">17,000</td>
+                    </tr>
+                    <tr>
+                        <td>Bio-Sensing</td>
+                        <td>Environmental Monitoring</td>
+                        <td>3</td>
+                        <td class="stipend">15,500</td>
+                    </tr>
+                    <tr>
+                        <td>Smart Sensing</td>
+                        <td>IoT Networks</td>
+                        <td>6</td>
+                        <td class="stipend">16,000</td>
+                    </tr>
+                    <tr>
+                        <td>Smart Sensing</td>
+                        <td>Structural Monitoring</td>
+                        <td>4</td>
+                        <td class="stipend">17,500</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+    <footer>
+        <img src="image/footer_logo.png" alt="Intelligent Sensing Lab" width="460" height="100">
+        <p>&copy;CityU 2024 sources of images and text from Wikipedia Commons and Courtesy of Icon
+            pack by Icons8 -- designed by <a href="design.html">MUSTAFA Syed Muhammad Bilal</a> </p>
+    </footer>
+    <script type="text/javascript" src= "./javascript/info.js"></script>
+
+</body>
+
+</html>

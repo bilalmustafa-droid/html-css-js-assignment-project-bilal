@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/default1.css">
+    <link rel="stylesheet" href="./css/visit.css">
+    <title>Visit</title>
+</head>
+
+<body>
+    <header>
+        <img id="headerlogo" src="image/logo.png" alt="Intelligent Sensing Lab" width="550" height="150">
+        <h1>Intelligent Sensing Lab</h1>
+    </header>
+    <nav>
+        <ul>
+            <li> <a href="home.html">Home</a></li>
+            <li> <a href="about.html">About</a> </li>
+            <li> <a href="apply.html">Apply</a></li>
+            <li><a href="visit.html">Visit</a></li>
+            <li><a href="information.html">Information</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <main>
+        <div class="welcome">
+            <p>Visit Intelligent Sensing Lab to witness groundbreaking research in sensor
+                technology. Our facility features:</p>
+            <ul>
+                <li>Cleanroom for nanoscale sensor fabrication</li>
+                <li>Environmental testing chambers</li>
+                <li>Sensor calibration and validation center</li>
+                <li>Prototyping workshop</li>
+            </ul>
+            <p>During your tour, you'll:</p>
+            <ul>
+                <li>See live demonstrations of our latest sensors</li>
+                <li>Meet leading researchers in optical, bio, and smart sensing</li>
+                <li>Learn about career and collaboration opportunities</li>
+            </ul>
+        </div>
+        <div class="locimage">
+            <img class="loc2" src="image/location.png" alt="location of the lab" width="800" height="800">
+        </div>
+        <div class="location">
+            <h2>Location</h2>
+            <p>Address: Tat Chee Avenue, Kowloon, Hong Kong SAR<br><br>
+                Tel: (852) 9876 5432<br><br>
+                Email: visit@intelligentsensinglab.edu.hk</p>
+        </div>
+
+        <div class="reservationblock">
+            <h2>Annual Day Open Registration</h2>
+            
+            <form id="reserveForm" action="#" method="get" onsubmit="return processReservation()">
+                <fieldset>
+                    <legend>Booking Information</legend>
+                    <label for="Date">Date</label>
+                    <input type="date" name="Date" id="Date" value="2025-11-15"><br>
+                    <label for="Time">Time</label>
+                    <select name="Time" id="Time">
+                        <option>9:00-10:00a.m.</option>
+                        <option>10:00-11:00a.m.</option>
+                        <option>2:00-3:00p.m.</option>
+                        <option>3:00-4:00p.m.</option>
+                    </select><br>
+                    <label for="Visitors">No. of Visitors</label>
+                    <input type="number" name="Visitors" id="Visitors"><br>
+
+                    <p id="message" style="text-align: center; margin: 5px 0;"></p>
+
+                    <button type="submit">Check Availability</button>
+                    
+                    <button type="reset" onclick="clearMessage()">reset</button>
+                </fieldset>
+            </form>
+        </div>
+    </main>
+    <footer>
+        <img src="image/footer_logo.png" alt="Intelligent Sensing Lab" width="460" height="100">
+        <p>&copy;CityU 2024 sources of images and text from Wikipedia Commons and Courtesy of Icon
+            pack by Icons8 -- designed by <a href="design.html">MUSTAFA Syed Muhammad Bilal</a> </p>
+    </footer>
+    <script type="text/javascript" src="./javascript/visit.js"></script>
+</body>
+
+</html>

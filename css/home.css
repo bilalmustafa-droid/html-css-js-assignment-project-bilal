@@ -1,0 +1,44 @@
+.information,
+.map-image {
+    float: left;
+    width: 47%;
+}
+/* @media screen and (max-width: 768px) {
+  .map-image,
+  .information {
+    float: none;
+    width: 100%;
+  }
+
+  div.map-image > img#secondimg {
+    width: 100%;
+  }
+} */
+
+#secondimg {
+  max-width: 100%;
+}
+
+div.map-image>img#firstimg {
+    width: 80%;
+    height: auto;
+}
+
+div.map-image>img#secondimg {
+    width: 60%;
+    height: auto;
+}
+.Welcome {
+    background-color: lightblue;
+    padding: 1%;
+    margin-top: 1%;
+    margin-bottom: 2%;
+}
+
+.Welcome>ul {
+    padding-left: 2.5%;
+}
+
+.information {
+  padding: 1%;
+}
